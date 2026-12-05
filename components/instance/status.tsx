@@ -7,7 +7,7 @@ import { statusClass } from "@/lib/format";
 const DOT: Record<string, string> = {
   running: "var(--theme-green)",
   deploying: "var(--theme-yellow)",
-  done: "var(--theme-fgDim)",
+  done: "var(--theme-neutral-50)",
   failed: "var(--destructive)",
 };
 
@@ -17,7 +17,7 @@ export function StatusBadge({ status }: { status: string }) {
     <Badge variant="outline" className={`gap-1.5 border-border ${SPACING.pill}`} data-status={status}>
       <span
         className="size-2 rounded-full"
-        style={{ background: known ? DOT[status] : "var(--theme-fgDim)" }}
+        style={{ background: known ? DOT[status] : "var(--theme-neutral-50)" }}
       />
       {status}
     </Badge>

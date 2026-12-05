@@ -11,12 +11,12 @@ import { formatTime, sortNewestFirst } from "./format";
 export const STATUS_COLOR: Record<Status, string> = {
   running: "var(--theme-green)",
   deploying: "var(--theme-yellow)",
-  done: "var(--theme-fgDim)",
+  done: "var(--theme-neutral-50)",
   failed: "var(--destructive)",
 };
 
 const EVENT_COLOR: Record<EventType, string> = {
-  ordered: "var(--theme-fgDim)",
+  ordered: "var(--theme-neutral-50)",
   activated: "var(--theme-cyan)",
   secret_read: "var(--theme-blue)",
   completed: "var(--theme-green)",
