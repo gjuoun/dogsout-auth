@@ -18,7 +18,7 @@ export const STATUS_COLOR: Record<Status, string> = {
 const EVENT_COLOR: Record<EventType, string> = {
   ordered: "var(--theme-neutral-50)",
   activated: "var(--theme-cyan)",
-  secret_read: "var(--theme-blue)",
+  secret_read: "var(--theme-primary)",
   completed: "var(--theme-green)",
   failed: "var(--destructive)",
 };

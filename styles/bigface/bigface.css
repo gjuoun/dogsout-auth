@@ -9,9 +9,9 @@
   --theme-neutral-25: #c1c2bb;
   --theme-neutral-50: #70736e;
   --theme-fg: #2f332f;
-  --theme-blue: #0076c2;
-  --theme-lightBlue: #0079b1;
-  --theme-paleBlue: #4a788d;
+  --theme-primary: #0076c2;
+  --theme-primary-light: #0079b1;
+  --theme-primary-pale: #4a788d;
   --theme-cyan: #007d92;
   --theme-green: #008500;
   --theme-burntOrange: #d53600;
@@ -25,9 +25,9 @@
   --theme-neutral-25: #50544f;
   --theme-neutral-50: #8c8f89;
   --theme-fg: #e8e9e1;
-  --theme-blue: #00b0ff;
-  --theme-lightBlue: #40c4ff;
-  --theme-paleBlue: #b3e5fc;
+  --theme-primary: #00b0ff;
+  --theme-primary-light: #40c4ff;
+  --theme-primary-pale: #b3e5fc;
   --theme-cyan: #66d9ef;
   --theme-green: #00c853;
   --theme-burntOrange: #fc5d23;

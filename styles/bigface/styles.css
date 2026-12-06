@@ -67,7 +67,7 @@
   --card-foreground: var(--theme-fg);
   --popover: var(--theme-neutral-5);
   --popover-foreground: var(--theme-fg);
-  --primary: var(--theme-blue);
+  --primary: var(--theme-primary);
   /* Ruling 2026-10-27: the ink on the primary fill is the canvas colour in BOTH modes. */
   --primary-foreground: var(--theme-bg);
   --secondary: var(--theme-neutral-5);
@@ -79,22 +79,22 @@
   --destructive: var(--theme-burntOrange);
   --border: var(--theme-neutral-15);
   --input: var(--theme-neutral-15);
-  --ring: var(--theme-blue);
+  --ring: var(--theme-primary);
   /* the chart ramp, re-picked 2026-10-27: blue first, then the cool accents in palette order. The old
      group (blue, lime, yellow, burnt-orange, purple) is retired. */
-  --chart-1: var(--theme-blue);
-  --chart-2: var(--theme-lightBlue);
-  --chart-3: var(--theme-paleBlue);
+  --chart-1: var(--theme-primary);
+  --chart-2: var(--theme-primary-light);
+  --chart-3: var(--theme-primary-pale);
   --chart-4: var(--theme-cyan);
   --chart-5: var(--theme-green);
   --sidebar: var(--theme-neutral-5);
   --sidebar-foreground: var(--theme-fg);
-  --sidebar-primary: var(--theme-blue);
+  --sidebar-primary: var(--theme-primary);
   --sidebar-primary-foreground: var(--theme-bg);
   --sidebar-accent: var(--theme-neutral-5);
   --sidebar-accent-foreground: var(--theme-fg);
   --sidebar-border: var(--theme-neutral-15);
-  --sidebar-ring: var(--theme-blue);
+  --sidebar-ring: var(--theme-primary);
 }
 
 @layer base {
